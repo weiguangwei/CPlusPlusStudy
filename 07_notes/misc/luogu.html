@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>直达洛谷</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="0;url=https://www.luogu.com.cn/">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: radial-gradient(circle at 30% 20%, #1f2a44 0%, #0d1117 55%, #06080c 100%);
+    color: #e6edf3;
+    font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif;
+    display: flex; align-items: center; justify-content: center;
+    min-height: 100vh;
+  }
+  .card {
+    width: min(560px, 90vw);
+    padding: 40px 36px;
+    border-radius: 18px;
+    background: rgba(22, 27, 34, 0.82);
+    border: 1px solid rgba(255,255,255,0.09);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+    text-align: center;
+  }
+  .logo { font-size: 44px; font-weight: 800; color: #52c41a; letter-spacing: 2px; }
+  .logo span { color: #e6edf3; }
+  .tip { margin: 14px 0 26px; color: #8a939e; font-size: 14px; }
+  .spinner {
+    width: 26px; height: 26px; margin: 0 auto 22px;
+    border: 3px solid rgba(82,196,26,0.25);
+    border-top-color: #52c41a; border-radius: 50%;
+    animation: spin 0.9s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  a.lnk {
+    display: inline-block; padding: 10px 18px; border-radius: 10px;
+    background: rgba(82,196,26,0.12); border: 1px solid rgba(82,196,26,0.45);
+    color: #7ee787; text-decoration: none; font-size: 14px;
+    transition: background 0.15s, transform 0.15s;
+  }
+  a.lnk:hover { background: rgba(82,196,26,0.25); transform: translateY(-1px); }
+  .user { margin-top: 24px; color: #6e7681; font-size: 12.5px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">洛<span>谷</span></div>
+    <div class="spinner"></div>
+    <div class="tip">正在直达洛谷… 如果没有自动跳转，点下面按钮</div>
+    <div class="links">
+      <a class="lnk" href="https://www.luogu.com.cn/">洛谷首页</a>
+      <a class="lnk" href="https://www.luogu.com.cn/problem/list">题库</a>
+      <a class="lnk" href="https://www.luogu.com.cn/user/2361425">我的主页</a>
+      <a class="lnk" href="https://www.luogu.com.cn/auth/login">登录</a>
+    </div>
+    <div class="user">账号：sleepinsleep（UID 2361425）· 信息保存在本机</div>
+  </div>
+  <script>setTimeout(function(){ location.replace("https://www.luogu.com.cn/"); }, 500);</script>
+</body>
+</html>
