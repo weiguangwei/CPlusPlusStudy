@@ -1,5 +1,9 @@
 #include <iostream>
 #include "workerManager.h"
+#include "worker.h"
+#include "employee.h"
+#include "manager.h"
+#include "boss.h"
 #ifdef _WIN32
 #include <windows.h>
 #endif
@@ -26,9 +30,54 @@ int main(){
 SetConsoleCP(CP_UTF8);
 SetConsoleOutputCP(CP_UTF8);
 #endif
+    // //测试多态功能
+    // Worker * worker = NULL;
+    // worker = new Employee(1,"张三",1);
+    // worker->showInfo();
+    // delete worker;
+
+    // worker = new manager(2,"李四",2);
+    // worker->showInfo();
+    // delete worker;
+
+    // worker = new boss(3,"王五",3);
+    // worker->showInfo();
+    // delete worker;
+
     //实例化管理者对象
     workManager wm;
+
+
+    int choice; //用来存储用户的选项
+
+
+    while(true){
     wm.Show_Menu();
+    std::cout << "请输入您的选择：" << std::endl;
+    std::cin >> choice;
+    switch (choice){
+        case 0: //退出系统
+        wm.exitSystem();
+            break;
+        case 1: //增加职工
+            break;
+        case 2: //显示职工
+            break;
+        case 3: //删除职工
+            break;        
+        case 4: //修改职工
+            break;
+        case 5: //查找职工
+            break;        
+        case 6: //排序职工
+            break;
+        case 7: //清空文件
+            break;        
+        default:
+            system("cls");//清屏操作
+            break;
+    }
+    }
     system("pause");
     return 0;
 }

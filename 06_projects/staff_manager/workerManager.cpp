@@ -19,3 +19,10 @@ void workManager::Show_Menu() {
     std::cout << "**********  7.清空所有文档  **********" << std::endl;
     std::cout << "****************************************" << std::endl;
 }
+
+//退出系统
+void workManager::exitSystem(){
+    std::cout << "欢迎下次再使用" <<std::endl;
+    system("pause");
+    exit(0);
+}
